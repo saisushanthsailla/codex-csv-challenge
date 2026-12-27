@@ -1,0 +1,7 @@
+id,name,email,city,missing_fields
+1,Asha,asha@example.com,Hyderabad,
+2,Ravi,,Pune,email
+3,Meera,meera@example.com,,city
+4,,dev@example.com,Delhi,name
+5,Neel,neel@example.com,Mumbai,
+6,Ira,ira@example.com,Goa,
